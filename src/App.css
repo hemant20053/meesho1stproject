@@ -1,0 +1,236 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: poppins, sans-serif;
+}
+
+nav .logo {
+  width: 80px;
+  height: 80px;
+}
+
+nav .logo img {
+  width: 100%;
+  height: 100%;
+}
+
+nav .menus ul li a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+nav .menus ul li a:hover {
+  text-decoration: underline;
+}
+
+.menus ul li {
+  padding: 0.5rem 1rem;
+}
+
+nav {
+  display: flex;
+  background-color: #0ff;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 1rem;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+}
+
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.menus ul {
+  list-style: none;
+  display: flex;
+}
+
+.bannerdata {
+  background-color: rgb(174, 214, 216);
+  height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lmbtn button:hover {
+  width: 136.17px;
+  background-color: rgb(99, 253, 253);
+  border-radius: 0.7rem;
+}
+
+.lmbtn button {
+  width: 136.17px;
+  height: 40px;
+  padding: 0.5rem 0;
+  border-radius: 0.7rem;
+  border: none;
+  cursor: pointer;
+  background-color: #0ff;
+}
+
+.bannerimg {
+  width: 600px;
+  height: auto;
+}
+
+.bannerimg img {
+  width: 100%;
+  height: 100%;
+}
+
+.headline h1 {
+  margin: 1rem 0;
+}
+
+.headline p {
+  margin: 1rem 0;
+}
+
+.headline button {
+  width: 136.17px;
+  margin: auto;
+  padding: 0.3rem 0;
+  border-radius: 0.7rem;
+  border: none;
+  cursor: pointer;
+  background-color: #0ff;
+}
+
+.collitems {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.collimg {
+  width: 200px;
+  height: 180px;
+  margin: 0 1rem;
+}
+
+.collimg img {
+  width: 100%;
+  height: 100%;
+}
+
+.login {
+  margin: 2rem auto;
+  width: 96%;
+  padding: 1rem;
+  border-radius: 0.7rem;
+}
+
+.login input {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  border-radius: 0.7rem;
+  border: 1px solid #0ff;
+}
+
+.logbtn button {
+  width: 120px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  background-color: #0ff;
+}
+
+.logbtn button:hover {
+  width: 120px;
+  background-color: rgb(99, 253, 253);
+  border-radius: 0.5rem;
+}
+
+.logbtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  
+}
+
+.login p {
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.login p span {
+  color: #000;
+  cursor: pointer;
+}
+
+.login p span:hover {
+  color: #35abde;
+  cursor: pointer;
+}
+
+.footer {
+  background-color: #0ff;
+  padding: 1rem;
+}
+
+.footer p{
+  text-align: center;
+}
+
+footer .logoimg{
+  width: 80px;
+  height: 80px;
+}
+
+footer .logoimg img{
+  width: 100%;
+  height: 100%;
+}
+
+footer{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.compinfo ul li {
+  list-style: none;
+  margin: 0.6rem 0;
+}
+
+footer .compinfo ul li a {
+  text-decoration: none;
+}
+
+footer .compinfo ul li a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+
+.policy_legal ul li {
+  list-style: none;
+  margin: 0.6rem 0;
+}
+
+footer .policy_legal ul li a {
+  text-decoration: none;
+}
+
+footer .policy_legal ul li a:hover {
+  color: #000;
+  text-decoration: underline;
+}
+
+.social_media a {
+  margin: 0.5rem 0.3rem;
+}
